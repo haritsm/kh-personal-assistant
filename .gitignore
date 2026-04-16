@@ -1,0 +1,4 @@
+node_modules/
+.env
+token.json
+harits-experiment-ai-7cd6a2373732.json*.json

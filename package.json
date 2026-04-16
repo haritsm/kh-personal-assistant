@@ -1,0 +1,22 @@
+{
+  "name": "kh-personal-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Personal financial assistant — Telegram bot that records receipts to Google Sheets via Claude AI",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@grammyjs/files": "^1.2.0",
+    "dotenv": "^17.3.1",
+    "google-auth-library": "^10.6.2",
+    "googleapis": "^171.4.0",
+    "grammy": "^1.41.1"
+  }
+}
